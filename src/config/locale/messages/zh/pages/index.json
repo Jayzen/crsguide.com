@@ -1,0 +1,315 @@
+{
+  "page": {
+    "show_sections": [
+      "hero",
+      "introduce",
+      "benefits",
+      "features",
+      "stats",
+      "testimonials",
+      "faq",
+      "cta"
+    ],
+    "sections": {
+      "hero": {
+        "id": "hero",
+        "title": "专业的CRS共同申报准则指南",
+        "highlight_text": "专业",
+        "description": "全面解读CRS政策，提供权威的税务合规指导。<br/>帮助您了解全球税收透明化趋势，确保合规申报。",
+        "announcement": {
+          "badge": "最新",
+          "title": "🎉 2025年CRS政策更新已发布",
+          "url": "/blog/crs-updates-2025"
+        },
+        "tip": "💡 免费访问基础指南和工具",
+        "buttons": [
+          {
+            "title": "开始学习",
+            "icon": "BookOpen",
+            "url": "/guides/basics",
+            "target": "_self",
+            "variant": "default"
+          },
+          {
+            "title": "免费工具",
+            "icon": "Wrench",
+            "url": "/tools",
+            "target": "_self",
+            "variant": "outline"
+          }
+        ],
+        "show_avatars": true,
+        "avatars_tip": "已帮助 5000+ 用户理解CRS",
+        "show_award": false,
+        "image": {
+          "src": "/imgs/crs/hero-dashboard.png",
+          "alt": "CRS Guide Dashboard",
+          "width": 1200,
+          "height": 800
+        },
+        "image_invert": {
+          "src": "/imgs/crs/hero-dashboard-dark.png",
+          "alt": "CRS Guide Dashboard",
+          "width": 1200,
+          "height": 800
+        }
+      },
+      "introduce": {
+        "block": "features-list",
+        "id": "introduce",
+        "title": "全面的CRS知识体系",
+        "label": "核心内容",
+        "description": "从基础概念到实操指南，CRS Guide为您提供系统化的CRS学习路径。",
+        "image": {
+          "src": "/imgs/crs/knowledge-system.png",
+          "alt": "知识体系"
+        },
+        "items": [
+          {
+            "title": "基础知识库",
+            "description": "深入浅出讲解CRS的概念、历史、运作机制和全球实施情况。",
+            "icon": "BookOpen",
+            "image": {
+              "src": "/imgs/crs/basics.png",
+              "alt": "基础知识"
+            }
+          },
+          {
+            "title": "国家指南",
+            "description": "详细解读中国、香港、新加坡等主要国家和地区的CRS政策。",
+            "icon": "Globe",
+            "image": {
+              "src": "/imgs/crs/countries.png",
+              "alt": "国家指南"
+            }
+          },
+          {
+            "title": "合规指导",
+            "description": "提供申报义务、尽职调查、风险规避的专业合规建议。",
+            "icon": "ShieldCheck",
+            "image": {
+              "src": "/imgs/crs/compliance.png",
+              "alt": "合规指导"
+            }
+          },
+          {
+            "title": "实用工具",
+            "description": "CRS自查工具、清单生成器、政策对比等实用工具助您轻松合规。",
+            "icon": "Wrench",
+            "image": {
+              "src": "/imgs/crs/tools.png",
+              "alt": "实用工具"
+            }
+          }
+        ],
+        "className": "bg-muted"
+      },
+      "benefits": {
+        "block": "features-accordion",
+        "id": "benefits",
+        "title": "为何选择CRS Guide",
+        "label": "平台优势",
+        "description": "专业、全面、实用——一站式解决您的CRS合规需求。",
+        "items": [
+          {
+            "title": "权威专业",
+            "description": "内容基于OECD官方文件和各国税务机关公告，由资深税务专家撰写和审核。",
+            "icon": "Award",
+            "image": {
+              "src": "/imgs/crs/authority.png",
+              "alt": "权威专业"
+            }
+          },
+          {
+            "title": "实时更新",
+            "description": "密切跟踪全球CRS政策动态，第一时间发布最新法规解读和政策分析。",
+            "icon": "RefreshCw",
+            "image": {
+              "src": "/imgs/crs/updates.png",
+              "alt": "实时更新"
+            }
+          },
+          {
+            "title": "实操导向",
+            "description": "不仅讲理论，更提供可操作的合规方案、案例分析和实用工具。",
+            "icon": "Target",
+            "image": {
+              "src": "/imgs/crs/practical.png",
+              "alt": "实操导向"
+            }
+          }
+        ]
+      },
+      "features": {
+        "id": "features",
+        "title": "丰富的功能和资源",
+        "description": "从学习到实践，CRS Guide为您提供全方位支持。",
+        "items": [
+          {
+            "title": "深度指南",
+            "description": "50+篇专业文章，覆盖CRS各个方面的详细解读。",
+            "icon": "BookMarked"
+          },
+          {
+            "title": "国家对比",
+            "description": "可视化对比工具，轻松了解不同国家的CRS政策差异。",
+            "icon": "Globe"
+          },
+          {
+            "title": "自查工具",
+            "description": "智能问卷评估，快速判断您的CRS申报义务。",
+            "icon": "CheckCircle"
+          },
+          {
+            "title": "案例分析",
+            "description": "真实案例研究，学习最佳实践和常见错误。",
+            "icon": "FileText"
+          },
+          {
+            "title": "资源下载",
+            "description": "白皮书、模板、政策文件等丰富资源免费下载。",
+            "icon": "Download"
+          },
+          {
+            "title": "专家咨询",
+            "description": "遇到复杂问题？可预约专业税务顾问一对一咨询。",
+            "icon": "Users"
+          }
+        ]
+      },
+      "stats": {
+        "id": "stats",
+        "title": "值得信赖的CRS平台",
+        "description": "数据证明我们的专业性和影响力",
+        "items": [
+          {
+            "title": "5000+",
+            "description": "用户信赖"
+          },
+          {
+            "title": "50+",
+            "description": "专业文章"
+          },
+          {
+            "title": "100+",
+            "description": "覆盖国家"
+          }
+        ],
+        "className": "bg-muted"
+      },
+      "testimonials": {
+        "id": "testimonials",
+        "title": "用户评价",
+        "description": "听听用户如何通过CRS Guide实现合规",
+        "items": [
+          {
+            "name": "张先生",
+            "role": "企业主",
+            "quote": "CRS Guide帮助我全面了解了CRS的要求，避免了很多潜在的税务风险。网站的内容专业、实用，工具也很便捷。",
+            "image": {
+              "src": "/imgs/avatars/user-1.png",
+              "alt": "张先生"
+            }
+          },
+          {
+            "name": "Lisa Chen",
+            "role": "高净值投资者",
+            "quote": "作为拥有多国资产的投资者，我一直担心CRS合规问题。这个网站提供的国家对比工具和专家咨询服务非常有帮助。",
+            "image": {
+              "src": "/imgs/avatars/user-2.png",
+              "alt": "Lisa Chen"
+            }
+          },
+          {
+            "name": "王会计师",
+            "role": "注册会计师",
+            "quote": "我经常推荐客户访问CRS Guide。这里的资料全面、更新及时，案例分析也很有参考价值，是我工作中的重要参考资源。",
+            "image": {
+              "src": "/imgs/avatars/user-3.png",
+              "alt": "王会计师"
+            }
+          },
+          {
+            "name": "David Lee",
+            "role": "银行合规经理",
+            "quote": "网站的金融机构尽职调查指南写得非常详细，帮助我们团队更好地理解和执行CRS要求。强烈推荐给同行。",
+            "image": {
+              "src": "/imgs/avatars/user-4.png",
+              "alt": "David Lee"
+            }
+          },
+          {
+            "name": "刘女士",
+            "role": "移民顾问",
+            "quote": "CRS对移民规划有重要影响，这个网站帮助我更好地为客户提供税务相关的建议。内容专业、易懂。",
+            "image": {
+              "src": "/imgs/avatars/user-5.png",
+              "alt": "刘女士"
+            }
+          },
+          {
+            "name": "Michael Wong",
+            "role": "律师",
+            "quote": "作为处理跨境税务的律师，我经常需要查阅各国的CRS政策。CRS Guide是一个非常便利的资源库，节省了我大量的研究时间。",
+            "image": {
+              "src": "/imgs/avatars/user-6.png",
+              "alt": "Michael Wong"
+            }
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "常见问题",
+        "description": "快速了解CRS的关键问题。更多问题请访问FAQ页面。",
+        "items": [
+          {
+            "question": "什么人需要关注CRS？",
+            "answer": "如果您在海外（非税收居民国）拥有金融账户，或者您是在本国持有账户的外国税收居民，都需要关注CRS。特别是高净值人士、跨国企业主、海外投资者、拥有多重国籍或税收居民身份的人士。"
+          },
+          {
+            "question": "CRS会交换哪些信息？",
+            "answer": "CRS交换的信息包括：账户持有人的姓名、地址、税收居民国、纳税人识别号（TIN）、账户号码、账户余额或价值、利息、股息、金融资产的买卖收益等各类所得。"
+          },
+          {
+            "question": "如何确定自己的税收居民身份？",
+            "answer": "税收居民身份通常由以下因素决定：（1）在某国拥有永久性住所；（2）在某国居住达到一定天数（如中国要求183天）；（3）主要经济利益所在地。具体规则因国家而异，建议咨询税务专业人士。"
+          },
+          {
+            "question": "CRS申报会产生税务负担吗？",
+            "answer": "CRS本身只是信息交换机制，不直接产生税务负担。但是，如果您此前未申报海外收入或资产，在信息交换后可能需要补缴税款、滞纳金甚至面临处罚。主动合规申报是最佳选择。"
+          },
+          {
+            "question": "我可以关闭海外账户来避免CRS吗？",
+            "answer": "关闭账户并不能解决问题。首先，已有的账户信息仍会被交换；其次，如果关闭账户是为了逃避税务义务，可能构成违法行为。正确做法是了解自己的税务义务，主动合规申报。"
+          },
+          {
+            "question": "我需要聘请专业顾问吗？",
+            "answer": "对于复杂情况建议寻求专业帮助：（1）拥有多重税收居民身份；（2）持有复杂的金融产品或结构；（3）涉及信托、基金会等特殊实体；（4）跨多个司法管辖区的资产配置；（5）不确定自己的申报义务。"
+          }
+        ]
+      },
+      "cta": {
+        "id": "cta",
+        "title": "开始您的CRS合规之旅",
+        "description": "立即访问我们的指南和工具，确保税务合规。",
+        "buttons": [
+          {
+            "title": "浏览指南",
+            "url": "/guides",
+            "target": "_self",
+            "icon": "BookOpen"
+          },
+          {
+            "title": "使用工具",
+            "url": "/tools",
+            "target": "_self",
+            "variant": "outline",
+            "icon": "Wrench"
+          }
+        ],
+        "className": "bg-muted"
+      }
+    }
+  }
+}
